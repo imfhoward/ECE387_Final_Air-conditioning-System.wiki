@@ -5,6 +5,8 @@ Air conditioning System
 Where does this idea come from?
 Since I live off-campus, I often go to those small gyms near the apartments’ office. Many times, during my workout, I feel lack of the oxygen. The situation usually become better when I move to an open space with plenty of fresh air. I did some research online and I found many people who have the same problem that I was facing. So, I want to come up with a solution to solve the air conditioning problem in the gem. 
 
+Video Demo:
+
 
 Parts I uses:
 - Air quality sensor
