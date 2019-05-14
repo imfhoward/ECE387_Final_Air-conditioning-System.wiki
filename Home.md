@@ -8,7 +8,7 @@ Since I live off-campus, I often go to those small gyms near the apartments’ o
 ## Video Demo:
 
 
-## Parts I uses:
+## Parts I used:
 - Air quality sensor
 - Barometer
 - Temperature & Humidity Sensor
