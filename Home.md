@@ -18,14 +18,13 @@ Since I live off-campus, I often go to those small gyms near the apartments’ o
 - Wi-Fi Module
 ### Total cost: 105$
 
-## Objects completed:
+## Completed objects:
 1. Data capturing from each individual sensor
 2. Data analyzing with multiple factor
 3. Mobile app with user interface
 4. Data transferring between smartphone and sensors
 
 ## Technical issues I met during the project:
-
 1. Serial communication between Arduino board and Wifi module.
 Way to solve: 
 When use serial communicating between two boards, choose different serial frequency to transmit data. Delay in each loop may also effect the data transmitting process. 
