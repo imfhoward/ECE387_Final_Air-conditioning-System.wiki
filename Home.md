@@ -1,14 +1,14 @@
 Welcome to the ECE387_Final wiki!
 
-Air conditioning System
+# Air conditioning System
 
-Where does this idea come from?
+## Where does this idea come from?
 Since I live off-campus, I often go to those small gyms near the apartments’ office. Many times, during my workout, I feel lack of the oxygen. The situation usually become better when I move to an open space with plenty of fresh air. I did some research online and I found many people who have the same problem that I was facing. So, I want to come up with a solution to solve the air conditioning problem in the gem. 
 
-Video Demo:
+## Video Demo:
 
 
-Parts I uses:
+## Parts I uses:
 - Air quality sensor
 - Barometer
 - Temperature & Humidity Sensor
@@ -16,15 +16,15 @@ Parts I uses:
 - Servo Motor
 - LCD Screen
 - Wi-Fi Module
-Total cost: 105$
+### Total cost: 105$
 
-Objects completed:
+## Objects completed:
 1. Data capturing from each individual sensor
 2. Data analyzing with multiple factor
 3. Mobile app with user interface
 4. Data transferring between smartphone and sensors
 
-Technical issues I met during the project:
+## Technical issues I met during the project:
 
 1. Serial communication between Arduino board and Wifi module.
 Way to solve: 
