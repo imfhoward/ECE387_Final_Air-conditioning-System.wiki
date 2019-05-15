@@ -44,6 +44,7 @@ You can not use the pin Name on the NodeMCU directly in the Arduino program. The
 Note:
 Double check if the board you want to use support the sensor you need!
 
-4. Energy consumption\n
+4. Energy consumption
+
 Note:
 Make sure you have enough power goes into the system. I suggest that put no more than three sensor on each power line. They might not have enough power to work at the same time. It is important to consider the power distribution a head of time, and maybe add additional power source if needed.
