@@ -5,20 +5,23 @@ Welcome to the ECE387_Final wiki!
 ## Where does this idea come from?
 Since I live off-campus, I often go to those small gyms near the apartments’ office. Many times, during my workout, I feel lack of the oxygen. The situation usually become better when I move to an open space with plenty of fresh air. I did some research online and I found many people who have the same problem that I was facing. So, I want to come up with a solution to solve the air conditioning problem in the gem. 
 
-## Video Demo:
-Project Demo: https://youtu.be/VhfUCdL6OvY
-
-Android APP Demo: https://youtu.be/CYVaD-rGtdw
-
 ## Parts I used:
 - Air quality sensor
 - Barometer
 - Temperature & Humidity Sensor
-- Step Motor
+- DC Motor
 - Servo Motor
 - LCD Screen
-- Wi-Fi Module
+- Wi-Fi Module (nodemcu)
 ### Total cost: 105$
+
+## How does the system work:
+The sensor will first collect data from the environment and store it in the Arduino mega board. Then, the Arduino board will analyze those data and give a air quality report displayed on the LCD screen. The LCD will display air quality, temperature, and humidity as my default setting. The components of the report can be modified if needed. The report will also be posted on the mobile app and on the website. Through the app or the website, customer have the options to manually turn on and off the air recycling system. With the air recycling system activated, the servo motor will open the windows for you, and the DC motor will start the fan. If the sensor detects high pollution in the air, the air recycling system will automatically be activated. It will also alert the customers by displaying red warning message on the app and the website. It can not be deactivated unless air quality goes to a save stage or have some person manually reboot the whole system. This setting is for extreme situation only! 
+
+## Video Demo:
+Project Demo: https://youtu.be/VhfUCdL6OvY
+
+Android APP Demo: https://youtu.be/CYVaD-rGtdw
 
 ## Completed objects:
 1. Data capturing from each individual sensor
