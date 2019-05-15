@@ -1,5 +1,3 @@
-Welcome to the ECE387_Final wiki!
-
 # Air conditioning System
 
 ## Where does this idea come from?
